@@ -3,7 +3,7 @@
  * Plugin Name: TMS Place of Business Sync
  * Plugin URI: https://github.com/devgeniem/tms-plugin-place-of-business-sync
  * Description: Sync Place Of Business CPT't from Tampere.fi Drupal site.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Requires PHP: 8.1
  * Author: Geniem Oy
  * Author URI: https://geniem.com
